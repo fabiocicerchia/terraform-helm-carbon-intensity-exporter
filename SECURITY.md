@@ -7,7 +7,7 @@
 | latest   | ✅        |
 | < latest | ❌        |
 
-Only the latest release of `fabiocicerchia-terraform-helm-carbon-intensity-exporter` receives security fixes.
+Only the latest release of `terraform-helm-carbon-intensity-exporter` receives security fixes.
 
 ## Reporting a vulnerability
 
